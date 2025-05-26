@@ -1,4 +1,6 @@
-They can connect via the spare laptops that are currently in mainland (there are 2 unused; could also use a testing laptop when they are not already in-use. login to these laptops using your FULL mcgill email address & password). In principle anybody in the Bernhardt group can also connect, which could be useful if you want to make use of bb-comp's GPUs while also interactively viewing files. Here are the steps on how to connect:
+They can connect via the spare laptops that are currently in mainland (there are 2 unused; could also use a testing laptop when they are not already in-use. login to these laptops using your FULL mcgill email address & password). In principle anybody in the Bernhardt group can also connect, which could be useful if you want to make use of bb-comp's GPUs while also interactively viewing files. 
+
+Here are the steps on how to connect:
 launch NoMachine client (from a lab laptop on the McGill wifi, or from home connected to the McGill VPN)
 connect to [bb-compxg-01.bic-node.mni.mcgill.ca](http://bb-compxg-01.bic-node.mni.mcgill.ca/), Port 22, using SSH protocol (note this is different from other remote desktop connections!) with your usual BIC username & password
 create a "New Desktop". There are a few options available here, I recommend "Ubuntu virtual desktop" with Debian, but these are really just aesthetic choices that will affect how the layout looks
