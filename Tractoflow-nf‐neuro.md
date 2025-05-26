@@ -168,8 +168,5 @@ singularity pull $SINGULARITY_CACHEDIR/scil.usherbrooke.ca-containers-scilus_2.0
 
 7. Run command from the repository -- modify NXF_SINGULARITY_CACHEDIR, SINGULARITY_CACHEDIR, TMPDIR folder paths
 ```
-NXF_SINGULARITY_CACHEDIR=/local_raid/data/pbautin/container/singularity_cache/cache \\
-SINGULARITY_CACHEDIR=/local_raid/data/pbautin/container/singularity_cache/cache \\
-TMPDIR=/local_raid/data/pbautin/software/nf-neuro/result/sub-003_ses-01/tmp  \\
-nextflow run main.nf --input data -profile singularity -resume
+NXF_SINGULARITY_CACHEDIR=/local_raid/data/pbautin/container/singularity_cache/cache SINGULARITY_CACHEDIR=/local_raid/data/pbautin/container/singularity_cache/cache TMPDIR=/local_raid/data/pbautin/software/nf-neuro/result/sub-003_ses-01/tmp  nextflow run main.nf --input data -profile singularity -resume
 ```
