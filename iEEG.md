@@ -1,0 +1,1 @@
+Electroencephalograms (EEGs) display a mixture of periodic and aperiodic fluctuations. Whereas periodic EEG signals produce peaks in power spectra, the aperiodic component manifests as the background spectral trend that decays with $ \frac{1}{f^B} $ apparent behaviour
