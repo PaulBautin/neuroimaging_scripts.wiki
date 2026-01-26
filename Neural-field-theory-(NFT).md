@@ -1,0 +1,1 @@
+Neural Field Theory (NFT) is a mathematical framework for modeling large-scale brain activity by treating neural populations as continuous fields, rather than individual neurons, allowing for the study of collective dynamics
